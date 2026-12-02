@@ -1,4 +1,4 @@
-# Universal Brightness Slider
+# Universal Brightness Slider for WIN11
 
 Monitor brightness from the Windows notification area, for Windows 10 and 11.
 
